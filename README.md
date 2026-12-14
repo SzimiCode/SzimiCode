@@ -1,12 +1,11 @@
 
 <div align="center">
-  <h1>Hey! I'm Szimi, Software Engineer Student</h1>
+  <h1>Software Engineer Student</h1>
   <img src="https://i.pinimg.com/736x/a6/eb/91/a6eb9133544876fd9eb59ec4ee266696.jpg" width="25%" align="right"/>
   <br><br>
 <pre>
-    💼 Software Engineer Student of Silesian University • Full-stack dev • .NET dev
+    💼 Software Engineer Student of Silesian University • Master UE Katowice • Full-stack dev 
     💻 Full-Stack development • C# •C++ •Python •Java
-    📖 Responsive Web Design • JavaScript Frameworks
     🎮 Code • Games • Music • Movies
     🐉 Dungeons & Dragons • Skiing • Plants
 </pre>
